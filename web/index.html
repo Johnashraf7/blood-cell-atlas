@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore eight normal blood-cell types with an educational microscopy classifier.">
+<title>Blood Cell Atlas</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <header>
+    <h1>Blood Cell Atlas</h1>
+    <p>Classify a microscope image of a single blood cell with a model trained on BloodMNIST.</p>
+  </header>
+  <div class="workspace">
+    <section aria-labelledby="image-label">
+      <h2 id="image-label">Microscope image</h2>
+      <div class="preview"><img id="preview" alt="Selected microscope image" hidden><p id="placeholder">Choose a sample to begin.</p></div>
+      <label for="upload">Upload a PNG, JPEG, or WebP</label>
+      <input id="upload" type="file" accept="image/png,image/jpeg,image/webp">
+      <p class="small">Use a cropped, single-cell example. Images stay in this browser.</p>
+      <h3>Benchmark samples</h3>
+      <div id="samples" class="samples" aria-label="BloodMNIST samples"></div>
+    </section>
+    <section aria-labelledby="results-label">
+      <h2 id="results-label">Model prediction</h2>
+      <p id="status" role="status">Loading classifier…</p>
+      <div id="scores"></div>
+      <p class="small" id="model-info"></p>
+    </section>
+  </div>
+  <footer>For coursework and microscopy education only. This benchmark uses normal cell images and is unsuitable for diagnosis or clinical decisions. Sample images from <a href="https://medmnist.com/v2" rel="noopener">BloodMNIST (Yang et al., from Acevedo et al.)</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</footer>
+</main>
+<script type="module" src="demo.mjs"></script>
+</html>

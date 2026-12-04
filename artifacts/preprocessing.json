@@ -1,0 +1,23 @@
+{
+  "architecture": "residual",
+  "trial": "Residual CNN",
+  "classes": [
+    "Basophil",
+    "Eosinophil",
+    "Erythroblast",
+    "Immature granulocyte",
+    "Lymphocyte",
+    "Monocyte",
+    "Neutrophil",
+    "Platelet"
+  ],
+  "image_size": [
+    28,
+    28
+  ],
+  "colorspace": "RGB",
+  "layout": "NCHW",
+  "pixel_divisor": 255,
+  "resize": "bilinear",
+  "crop": "center square"
+}
