@@ -4,6 +4,8 @@ Blood Cell Atlas classifies a single peripheral blood-cell image into one of eig
 
 The residual CNN was selected from five experiments across three architectures. It achieved **91.86% accuracy** and **90.64% macro-F1** on the 3,415-image holdout. The notebook includes per-class metrics and misclassified examples.
 
+[Hosted demo](https://blood-cell-atlas-dl-benchmark.johniskros.chatgpt.site) · [Project repository](https://github.com/Johnashraf7/blood-cell-atlas). Both currently require access from the owner.
+
 ## Run the project
 
 From this folder, use Python 3.11 and install the dependencies.
